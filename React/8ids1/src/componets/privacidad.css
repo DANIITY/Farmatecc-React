@@ -1,0 +1,10 @@
+/* privacidad.css */
+.privacidad-content {
+    padding-top: 70px; /* Ajusta el espacio superior para evitar que el contenido quede oculto detrás del navbar */
+    padding-bottom: 20px;
+  }
+  
+  .navbar {
+    margin-bottom: 20px;
+  }
+  

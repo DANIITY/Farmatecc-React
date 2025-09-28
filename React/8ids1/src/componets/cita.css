@@ -1,0 +1,173 @@
+/* Estilos para el Navbar personalizado */
+.custom-navbar {
+    background-color: #343a40;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link {
+    color: #fff;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.custom-navbar .nav-link {
+    margin-right: 10px;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #ccc;
+}
+
+/* Estilos para el contenedor principal */
+.main-container {
+    margin-top: 70px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1200px;
+    width: 100%;
+    overflow-y: auto; /* Permitir desplazamiento vertical */
+    max-height: calc(100vh - 70px); /* Altura máxima del contenedor */
+}
+
+/* Estilos para el formulario */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-control {
+    width: 100%;
+}
+
+/* Estilos para el mensaje de error */
+.error-message {
+    color: red;
+    margin-top: 10px;
+}
+
+.success-message {
+    color: green;
+    margin-top: 10px;
+}
+
+/* Estilos para el botón */
+.btn {
+    margin-top: 10px;
+    border: none;
+}
+
+/* Estilos para la tabla */
+.table {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    background-color: #0080ff;
+    color: #fff;
+    padding: 10px;
+}
+
+.table td {
+    text-align: center;
+    padding: 10px;
+}
+
+/* Estilos para el botón de regresar */
+.regresar-button-container {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.regresar-button {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: none;
+}
+
+.regresar-button:hover {
+    background-color: #5a6268;
+}
+
+/* Estilos adaptativos para diferentes tamaños de pantalla */
+@media (max-width: 768px) {
+    .custom-navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .custom-navbar .nav-link {
+        margin: 5px 0;
+    }
+
+    .main-container {
+        margin-top: 60px;
+        padding: 10px;
+    }
+
+    .table th, .table td {
+        font-size: 14px;
+    }
+
+    .regresar-button-container {
+        top: 10px;
+        left: 10px;
+    }
+
+    .regresar-button {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .custom-navbar {
+        padding: 5px;
+    }
+
+    .custom-navbar .nav-link {
+        font-size: 14px;
+        margin: 2px 0;
+    }
+
+    .main-container {
+        margin-top: 50px;
+        padding: 5px;
+    }
+
+    .table th, .table td {
+        font-size: 12px;
+    }
+
+    .regresar-button-container {
+        top: 5px;
+        left: 5px;
+    }
+
+    .regresar-button {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+}

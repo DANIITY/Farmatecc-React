@@ -1,0 +1,102 @@
+/* Estilos para el Navbar personalizado */
+.custom-navbar {
+    background-color: #343a40; /* Color de fondo del Navbar */
+    width: 100%; /* Ajuste para ocupar todo el ancho */
+    position: fixed; /* Fijar el Navbar en la parte superior */
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link {
+    color: #fff; /* Color del texto en el Navbar */
+    padding: 10px; /* Ajustar el padding para espaciar los elementos */
+    text-decoration: none; /* Quitar subrayado */
+}
+
+.custom-navbar .nav-link {
+    margin-right: 10px; /* Espacio entre los enlaces */
+}
+
+.custom-navbar .nav-link:hover {
+    color: #ccc; /* Color del texto al pasar el mouse */
+}
+
+/* Estilos para el contenedor principal */
+.main-container {
+    margin-top: 70px; /* Ajuste para dar espacio debajo del Navbar fijo */
+    padding: 20px;
+    background-color: #ffffff; /* Color de fondo del contenido principal */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para el contenedor */
+    max-height: 80vh; /* Altura máxima para el contenedor */
+    overflow-y: auto; /* Habilitar desplazamiento vertical */
+}
+
+
+/* Estilos para el formulario */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-control {
+    width: 100%;
+}
+
+/* Estilos para el mensaje de error */
+.error-message {
+    color: red;
+    margin-top: 10px;
+}
+
+/* Estilos para el botón */
+.btn {
+    margin-top: 10px;
+}
+
+/* Estilos para la tabla */
+.table {
+    margin-top: 20px;
+}
+
+/* Estilos para los encabezados de la tabla */
+.table th {
+    background-color: #343a40;
+    color: #fff;
+}
+
+/* Estilos para las filas de la tabla */
+.table td {
+    text-align: center;
+}
+
+/* Estilos para el contenedor del botón de regresar */
+.regresar-button-container {
+    position: absolute;
+    top: 10px;
+    right: 0;
+    z-index: 2;
+    width: 140px; /* Ajuste del ancho del contenedor */
+    height: 40px; /* Ajuste de la altura del contenedor */
+}
+
+/* Estilos para el botón de regresar */
+.regresar-button {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    white-space: nowrap;
+    /* Elimina la transición para el color de fondo */
+}
+
+.regresar-button:hover {
+    background-color: #5a6268;
+}

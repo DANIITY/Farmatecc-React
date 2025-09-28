@@ -1,0 +1,167 @@
+/* Estilos para el Navbar personalizado */
+.custom-navbar {
+    background-color: #40a0ff; /* Color de fondo del Navbar */
+    width: 100%; /* Ajuste para ocupar todo el ancho */
+    position: fixed; /* Fijar el Navbar en la parte superior */
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link {
+    color: #fff; /* Color del texto en el Navbar */
+    padding: 10px; /* Ajustar el padding para espaciar los elementos */
+    text-decoration: none; /* Quitar subrayado */
+}
+
+.custom-navbar .nav-link {
+    margin-right: 10px; /* Espacio entre los enlaces */
+}
+
+.custom-navbar .nav-link:hover {
+    color: #ccc; /* Color del texto al pasar el mouse */
+}
+
+/* Estilos para el contenedor principal */
+.main-container {
+    margin-top: 70px; /* Ajuste para dar espacio debajo del Navbar fijo */
+    padding: 20px;
+    background-color: #f8f9fa; /* Color de fondo del contenido principal */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para el contenedor */
+    width: 100%; /* Asegúrate de que el contenedor use todo el ancho disponible */
+    box-sizing: border-box; /* Incluye padding y border en el ancho total */
+    max-height: 80vh; /* Ajusta el máximo alto del contenedor */
+    overflow-y: auto; /* Habilita el scroll vertical */
+}
+
+/* Estilos para el formulario */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-control {
+    width: 100%;
+}
+
+/* Estilos para el mensaje de error */
+.error-message {
+    color: red;
+    margin-top: 10px;
+}
+
+/* Estilos para el botón */
+.btn {
+    margin-top: 10px;
+}
+
+/* Estilos para la tabla */
+.table {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Estilos para los encabezados de la tabla */
+.table th {
+    background-color: #0080ff;
+    color: #fff;
+    padding: 10px;
+}
+
+/* Estilos para las filas de la tabla */
+.table td {
+    text-align: center;
+    padding: 10px;
+}
+
+/* Estilos para el botón de regresar */
+.regresar-button-container {
+    position: fixed;
+    top: 10px;
+    left: 10px; /* Ajusta según sea necesario */
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.regresar-button {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 20px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.regresar-button:hover {
+    background-color: #5a6268;
+}
+
+/* Estilos adaptativos para diferentes tamaños de pantalla */
+@media (max-width: 768px) {
+    .custom-navbar {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .custom-navbar .nav-link {
+        margin: 5px 0;
+    }
+
+    .main-container {
+        margin-top: 60px; /* Menor espacio en dispositivos más pequeños */
+        padding: 10px;
+    }
+
+    .table th, .table td {
+        font-size: 14px;
+    }
+
+    .regresar-button-container {
+        top: 10px;
+        left: 10px;
+    }
+
+    .regresar-button {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .custom-navbar {
+        padding: 5px;
+    }
+
+    .custom-navbar .nav-link {
+        font-size: 14px;
+        margin: 2px 0;
+    }
+
+    .main-container {
+        margin-top: 50px; /* Menor espacio en dispositivos más pequeños */
+        padding: 5px;
+    }
+
+    .table th, .table td {
+        font-size: 12px;
+    }
+
+    .regresar-button-container {
+        top: 5px;
+        left: 5px;
+    }
+
+    .regresar-button {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+}
